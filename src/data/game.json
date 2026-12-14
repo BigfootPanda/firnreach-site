@@ -1,7 +1,7 @@
 {
-	"version": "0.1.1",
-	"tag": "v0.1.1",
-	"releaseDate": "2026-10-23",
+	"version": "0.1.3",
+	"tag": "v0.1.3",
+	"releaseDate": "2026-11-28",
 	"towers": [
 		{
 			"id": 10,
@@ -4258,7 +4258,7 @@
 			"short": "Burrower",
 			"category": "Unique",
 			"threat": "Medium",
-			"description": "The Rime's own miner. It tunnels through frozen earth faster than you mine light. Shoot it when it comes up for air.",
+			"description": "The field's own miner. It tunnels through frozen earth faster than you mine light. Shoot it when it comes up for air.",
 			"ability": "Burrow: Periodically becomes untargetable by moving underground.",
 			"howToSpot": "It dives into the snow (you can't hit it down there) and bursts back out. Its bite lands 0.4 s after it rears up. Fire when it surfaces.",
 			"boss": false,
@@ -4342,45 +4342,11 @@
 		},
 		{
 			"title": "FIRST BUILDS + THE TEAM BANK",
-			"body": "Your first tower each match is free, any type (not the Base or the Bank): the build bar marks it FREE. Upgrades always cost, and a free tower sells for nothing.\nThe Bank (UTILITY) is the team's shared store: deposit crystals there (Z facing it, or E for its panel; in the commander view select it) and they stop weighing you down. Each night you may take back your own deposits plus an equal share of what the others put in. Every deposit and withdrawal shows in the team feed."
+			"body": "Your first tower each match is free, any type (not the Base or the Bank): the build bar marks it FREE. Upgrades always cost, and a free tower sells for nothing.\nThe Bank (UTILITY) is the team's shared store: deposit crystals there (Z facing it, or E for its panel; in the commander view select it) and they stop weighing you down. Each wave you may take back your own deposits plus an equal share of what the others put in. Every deposit and withdrawal shows in the team feed."
 		}
 	],
-	"relics": [
-		{
-			"id": "Lantern",
-			"name": "Frozen Lantern",
-			"lore": "A miner's lantern, still faintly lit after who knows how long in the ice. Cut into the glass: three peaks over a closed eye. Skarnholt's mark, the old Company's. They lived under this ice before us, and they closed the eye on purpose.",
-			"hint": "A warm light glints in the rock maze, a short walk from where the cage sets you down. Walk into it to bring it home.",
-			"reward": "The Hollow's library alcove lights up and the lantern takes its place on the plinth.",
-			"book": {
-				"title": "The Skarnholt Ledger",
-				"text": "Tallies in a tidy hand: red, purple, amber, obsidian, more loads every season. The last line is underlined twice: \"Deep shaft opened. Bonus to all crews.\""
-			}
-		},
-		{
-			"id": "SurveyLog",
-			"name": "Surveyor's Log",
-			"lore": "Water-stained pages in the Company surveyor's hand. The last entry: \"The deep light sings at night. The colossi walk toward the song, not toward us. We are the ones making it louder. We sealed the lower gate.\"",
-			"hint": "After the first night, a survey stake glows far out past the landing site. The log lies beside it.",
-			"reward": "The Survey Table is restored and the map of the old tunnels goes up on the Hollow's wall.",
-			"book": {
-				"title": "Survey Notes, year three",
-				"text": "A careful sketch of a colossus mid-stride, its head turned away from the camp. Under it, in the surveyor's hand: \"toward the song.\""
-			}
-		},
-		{
-			"id": "HeartShard",
-			"name": "Heart of the Hollow",
-			"lore": "A shard of blue ice, warm in the hand, humming the note the deep light sings. The echo stones were keeping it. It fits the socket in the Company's gate.",
-			"hint": "Three echo stones hum somewhere in the maze. Wake all three in one match and follow the sound.",
-			"reward": "The Sealed Gate beneath the Hollow opens.",
-			"book": {
-				"title": "On Sealing a Gate",
-				"text": "The Company's instructions, half washed out: \"...white light, bled cold, poured in the socket... the Heart holds it... do not drill below the second bench.\""
-			}
-		}
-	],
-	"relicIntro": "Skarnholt left things in the ice. Walk into one to bring it home: each survivor earns their own, once per profile. Relics restore the Hollow and tell you what happened here. They never change your stats.",
+	"relics": [],
+	"relicIntro": "In the Hollow: ",
 	"achievements": [],
 	"skillBranches": [
 		{
@@ -4739,7 +4705,7 @@
 					"id": "pow_conduit",
 					"branch": "POWER",
 					"name": "Conduit",
-					"summary": "+15% power transfer rate (hold F / auto-feed) per rank.",
+					"summary": "+15% power transfer rate (hold {FeedPower} or auto-feed) per rank.",
 					"costs": [
 						1,
 						2,
@@ -5270,7 +5236,7 @@
 					"id": "adv_qm_ledger",
 					"branch": "QUARTERMASTER",
 					"name": "Ledger",
-					"summary": "Every player in the match earns 4% / 8% / 12% more Rime Essence.",
+					"summary": "Every player in the match earns 4% / 8% / 12% more Essence.",
 					"costs": [
 						2,
 						3,
@@ -5526,41 +5492,41 @@
 		"lengths": [
 			{
 				"name": "Short",
-				"description": "A quick night. About 9 minutes: 6 waves that ramp up fast. Run past the time and it's OVERTIME: every wave comes faster and hits harder.",
+				"description": "",
 				"waves": 6
 			},
 			{
 				"name": "Standard",
-				"description": "A full night. About 15 minutes: 10 waves, bosses on 5 and 10. Run past the time and it's OVERTIME: every wave comes faster and hits harder.",
+				"description": "",
 				"waves": 10
 			},
 			{
 				"name": "Long",
-				"description": "A long one. Pack boots. About 25 minutes: 15 waves with longer nights to build. Run past the time and it's OVERTIME.",
+				"description": "",
 				"waves": 15
 			},
 			{
 				"name": "Endless",
-				"description": "The Long Night: the cage comes when the Base falls. After wave 10 the waves grow fast; survive wave 20 on Medium or harder to hold the Hollow. Your best wave is recorded.",
+				"description": "",
 				"waves": 0
 			}
 		],
 		"upgradeCost": [
 			{
 				"name": "Obsidian Only",
-				"description": "All player upgrades will only cost Obsidian crystals."
+				"description": ""
 			},
 			{
 				"name": "Standard",
-				"description": "Each upgrade has its own color: Mine Speed costs Amber, Mine Yield costs Obsidian, Move Speed costs Red."
+				"description": ""
 			},
 			{
 				"name": "Per Color Yield",
-				"description": "Mine Yield is bought separately for each crystal color and paid in that color. Mine Speed costs Amber, Move Speed costs Red."
+				"description": ""
 			},
 			{
 				"name": "Per Color",
-				"description": "Mine Yield and Mine Speed are bought separately for each crystal color, each paid in its own color. Move Speed costs Red."
+				"description": ""
 			}
 		],
 		"prepSeconds": [
@@ -5629,7 +5595,7 @@
 		},
 		{
 			"id": "TeamBank",
-			"text": "Bank crystals at the Bank for the team: press Z facing it (or E for its panel). Anyone can take their own back plus a fair share of the rest each night."
+			"text": "Bank crystals at the Bank for the team: press Z facing it (or E for its panel). Anyone can take their own back plus a fair share of the rest each wave."
 		},
 		{
 			"id": "Ping",
@@ -5784,6 +5750,12 @@
 			"action": "Sprint (hold)",
 			"section": "FIRST PERSON",
 			"key": "Shift"
+		},
+		{
+			"id": "Slide",
+			"action": "Slide (while sprinting)",
+			"section": "FIRST PERSON",
+			"key": "Ctrl"
 		},
 		{
 			"id": "Mine",

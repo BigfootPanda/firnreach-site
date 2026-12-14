@@ -37,13 +37,15 @@ const year = new Date().getFullYear();
 		<meta property="og:title" content={fullTitle} />
 		<meta property="og:description" content={description} />
 		<meta name="twitter:card" content="summary" />
-		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="icon" href="/favicon.ico" sizes="48x48" />
+		<link rel="icon" href="/brand/favicon-64.png" type="image/png" sizes="64x64" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 	</head>
 	<body>
 		<a class="skip" href="#main">Skip to content</a>
 		<header class="top">
 			<div class="top-inner">
-				<a class="wordmark" href="/" aria-label="Firnreach home">FIRNREACH</a>
+				<a class="wordmark" href="/" aria-label="Firnreach home"><img src="/brand/firnreach-logo-400.png" alt="Firnreach" width="400" height="122" /></a>
 				<nav aria-label="Site">
 					{
 						NAV.map(({ href, label }) => (
@@ -64,7 +66,7 @@ const year = new Date().getFullYear();
 		</main>
 		<footer class="foot">
 			<div class="foot-inner">
-				<span class="wordmark small">FIRNREACH</span>
+				<img class="wordmark-img small" src="/brand/firnreach-logo-400.png" alt="Firnreach" width="400" height="122" />
 				<span>Survival tower defense for 1 to 8 players.</span>
 				<a class="foot-discord" href={SITE.discordUrl} rel="noopener">
 					<DiscordIcon size={18} />

@@ -1,5 +1,95 @@
 [
 	{
+		"version": "0.1.3",
+		"title": "Quick Feet",
+		"date": "2026-11-28",
+		"slug": "v0-1-3",
+		"items": [
+			"Faster on your feet. Matches start at Move Speed level 2 (walk 4.8 m/s, sprint 7.2 m/s), with quick starts, stops, turns and an instant sprint.",
+			"New: slide. Sprint, then press {Slide} (B on a gamepad). Slide has its own key in Settings > Controls.",
+			"Hits feel solid. Your pick pauses briefly when it bites, gray rocks crack with new sounds, heavy hits stagger enemies (bosses only flinch), your gun flashes the instant you click, and mouse aim is raw 1:1.",
+			"Boss nights bite harder. Each night's boss comes a wave early, hits walls harder the longer it is held, and enrages after 90 s. The last boss has double health.",
+			"Mountain Front: a fallen Base goes dark instead of collapsing. Relight it at the kiosk between waves and it comes back at half health. The ledge guns above the cave now fire.",
+			"The minimap shows the rings and their open gaps and sits top right in first person. Your first two matches give short tips and a WALL HERE marker.",
+			"New looks: a new logo and icon, a frozen river, lighter rocks at night, crumbling Insane rocks, a new cave door, no purple night glow from crystals, and a Shield dome that fades when it breaks.",
+			"The Hollow: a trolley on the arrival platform, new library furniture and survey table, new parkas, helmets and boots at the Tailor, and the Gatewright's cloak moves as cloth again.",
+			"Easier to read: a bottom panel for what you select, the Bank and upgrades in the bottom bar, short big numbers (99.9k), outlined damage numbers, notices clear of panels, and buttons that click.",
+			"Fixes: rejoining restores your own health and POWER; shots hit the boss you see; stuck enemies take a newly opened path; no more white hit flashes; a damaged save loads its backup; your own hits are heard in big fights; lobby buttons fit the screen."
+		],
+		"images": [
+			{
+				"src": "v0-1-3/quick-feet.jpg",
+				"caption": "Faster on your feet: a full sprint the moment you press it.",
+				"note": 0
+			},
+			{
+				"src": "v0-1-3/slide.jpg",
+				"caption": "Sprint, then slide.",
+				"note": 1
+			},
+			{
+				"src": "v0-1-3/pick-hit.jpg",
+				"caption": "Your pick bites with a short pause.",
+				"note": 2
+			},
+			{
+				"src": "v0-1-3/minimap-rings.jpg",
+				"caption": "The minimap shows the rings and their open gaps.",
+				"note": 5
+			},
+			{
+				"src": "v0-1-3/frozen-river.jpg",
+				"caption": "The far edge of Mountain Front is a frozen river.",
+				"note": 6
+			},
+			{
+				"src": "v0-1-3/shield-dome.jpg",
+				"caption": "A broken Shield dome fades instead of popping.",
+				"note": 6
+			},
+			{
+				"src": "v0-1-3/cave-door.jpg",
+				"caption": "A new cave door at the Base.",
+				"note": 6
+			},
+			{
+				"src": "v0-1-3/hollow-trolley.jpg",
+				"caption": "A trolley waits on the Hollow's arrival platform.",
+				"note": 7
+			},
+			{
+				"src": "v0-1-3/tailor-goods.jpg",
+				"caption": "New parkas, helmets and boots at the Tailor.",
+				"note": 7
+			},
+			{
+				"src": "v0-1-3/damage-numbers.jpg",
+				"caption": "Damage numbers have a dark outline.",
+				"note": 8
+			},
+			{
+				"src": "v0-1-3/library.jpg",
+				"caption": "New library furniture in the Hollow.",
+				"note": 7
+			}
+		]
+	},
+	{
+		"version": "0.1.2",
+		"title": "Richer Rings",
+		"date": "2026-10-24",
+		"slug": "v0-1-2",
+		"items": [
+			"More crystals on Mountain Front. Every ring now holds at least 2 crystal nodes of each color in the first ring, 4 in the second, then 8, 16 and 32 in the outermost ring, spread at least 6 m apart. A solo player gets about three times the crystals in the first two rings, so you won't run dry near home.",
+			"Mountain Front fixes from the playtest: you no longer get caught on the little stones at the foot of the ring cairns (the tall standing stones still block); enemies no longer stall at the foot of the big cliff wall (they find a way around, and one stuck for a few seconds breaks the rock in front of it); the thick ring of rocks around the cave mouth's clearing is gone; pine trees no longer grow out of boulders.",
+			"New BASE button in commander view. With nothing selected, the command card has a BASE button that opens the Base from anywhere, so you can upgrade it and buy this match's player upgrades without walking back. Home still jumps the camera to your Base.",
+			"New HUNTED badge: a dark glass plate with an ice rim, a glowing red word and a count of the enemies after you. On Mountain Front the top bar says BASE HIDDEN during the quiet start and BASE FOUND once the enemies sense you. In commander view the under-attack notice breaks cleanly at large UI sizes and sits below the badge.",
+			"The Hollow's lift cage is rebuilt: clean straight bars instead of torn edges, and the MAX 8 PERSONS sign reads in full. The flat white snow patches beside the Tailor's counter are gone too.",
+			"New option: Record my play (Settings > Help). It's off unless you turn it on. While it's on, the game saves what you see and do in each match to this PC (never chat, typed text or names) and sends nothing anywhere. A REC mark shows while it records. Found a bug? Open the recordings folder from the same screen and send us the one from that match.",
+			"Fixes: leaving a match no longer undoes Hollow shop purchases or lobby loadout changes you made during it."
+		]
+	},
+	{
 		"version": "0.1.1",
 		"title": "Hunted",
 		"date": "2026-10-23",

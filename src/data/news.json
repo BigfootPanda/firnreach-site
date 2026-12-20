@@ -1,5 +1,29 @@
 [
 	{
+		"version": "0.1.4",
+		"title": "By Hand",
+		"date": "2026-12-19",
+		"slug": "v0-1-4",
+		"items": [
+			"Warded enemies. From wave 3, some enemies wear a violet shell that stops tower fire. Break it with a gun you carry or a tower you man. Near your towers it fades in about 20 seconds.",
+			"Breaches. From wave 4, in some waves, warded Ice Brawlers dig up near your Base. A ring and a red BREACH mark warn you 6 seconds ahead.",
+			"Halvar teaches new players in the Tutorial, then plays beside you in the first match you host.",
+			"Boss weak spots: your own shots deal 10% more there, down from double. The new Keen Eye skill raises that to 20%, then 30%.",
+			"Building: upgrades keep a building's damage instead of healing it. You can only build where you could walk. Shield Walls show their real power cost.",
+			"Guns: a stand keeps charging the gun you carry, and an empty gun says why it isn't charging. Guests' manned guns fire the instant they click.",
+			"Playing together: match settings are easier to reach in the lobby. Steam invites always end in a join or in a message that says why not, and an invite that has to wait stays on screen.",
+			"Match end: guests now see the same ending as the host. A win pays half of the Heart Stones in your pocket, rounded up, and the final boss's stones in full. Stones left on the ice are lost.",
+			"Closing the game window in a match counts like LEAVE: a loss, and you keep what you earned.",
+			"Achievements: Overcharged, Back on Your Feet and Maze Master can be earned now, Hold the Line needs 200 damage, and guests get theirs at the end of the match. Modded matches don't count.",
+			"The Hollow: one press buys one thing, and a double-click can no longer reset your profile.",
+			"Players who come back at the same moment no longer stand inside each other.",
+			"Clicking past the edge of the map no longer disconnects guests.",
+			"Solo: supplies and the Repair Kit you bring from the Hollow now reach your match.",
+			"Saves: a damaged or missing profile comes back from a good copy, and the game tells you when it can't save.",
+			"Fixes: a huge crystal drop no longer freezes you, enemies avoid spawning on your buildings, stuck miners free themselves, and long pasted chat no longer disconnects you."
+		]
+	},
+	{
 		"version": "0.1.3",
 		"title": "Quick Feet",
 		"date": "2026-11-28",

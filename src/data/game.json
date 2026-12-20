@@ -1,7 +1,7 @@
 {
-	"version": "0.1.3",
-	"tag": "v0.1.3",
-	"releaseDate": "2026-11-28",
+	"version": "0.1.4",
+	"tag": "v0.1.4",
+	"releaseDate": "2026-12-19",
 	"towers": [
 		{
 			"id": 10,
@@ -141,7 +141,7 @@
 					"level": 5,
 					"hp": 8000,
 					"shield": 4000,
-					"shieldRecharge": 200,
+					"shieldRecharge": 160,
 					"reflect": 0,
 					"damage": 0,
 					"rangeCells": 0,
@@ -172,7 +172,7 @@
 					"level": 6,
 					"hp": 16000,
 					"shield": 8000,
-					"shieldRecharge": 20,
+					"shieldRecharge": 320,
 					"reflect": 0,
 					"damage": 0,
 					"rangeCells": 0,
@@ -203,7 +203,7 @@
 					"level": 7,
 					"hp": 32000,
 					"shield": 16000,
-					"shieldRecharge": 40,
+					"shieldRecharge": 640,
 					"reflect": 0,
 					"damage": 0,
 					"rangeCells": 0,
@@ -234,7 +234,7 @@
 					"level": 8,
 					"hp": 64000,
 					"shield": 32000,
-					"shieldRecharge": 80,
+					"shieldRecharge": 1280,
 					"reflect": 0,
 					"damage": 0,
 					"rangeCells": 0,
@@ -4334,7 +4334,7 @@
 		},
 		{
 			"title": "SURVIVAL",
-			"body": "Mine Red / Purple / Amber / Obsidian crystals (gray rocks give +5 of a random color). Your backpack sets how much you can carry; past your strength a heavy load slows you, past the capacity you crawl, and at twice it you stop.\nPlace a Base early - it's what the enemies attack, and its level caps your upgrades.\nGenerators power nearby towers; batteries store and relay power.\nPrep is the short daylight. Then the dark comes once a match and stays; the quiet between waves is a night to rebuild. A wave is beaten once most of it is down: the next one comes soon after, or when the night runs out, and you can call it early. A boss walks every few waves (every 5th in a Standard match, and always on the last). Run past the match's time and it's OVERTIME: every wave comes faster and hits harder. Survive them all to win; if the Base falls and everyone is down, you lose."
+			"body": "Mine Red / Purple / Amber / Obsidian crystals (gray rocks give +5 of a random color). Your backpack sets how much you can carry; past your strength a heavy load slows you, past the capacity you crawl, and at twice it you stop.\nYour Base is the kiosk in the cave wall. Enemies attack it, and its level caps your upgrades.\nGenerators power nearby towers; batteries store and relay power.\nPrep is the short daylight. Then the dark comes once a match and stays; the quiet between waves is a night to rebuild. A wave is beaten once most of it is down: the next one comes soon after, or when the night runs out, and you can call it early. A boss walks every few waves (every 5th in a Standard match, and always on the last). Run past the match's time and it's OVERTIME: every wave comes faster and hits harder. Survive them all to win; if the Base falls and everyone is down, you lose."
 		},
 		{
 			"title": "PINGS + MARKS",
@@ -4342,7 +4342,7 @@
 		},
 		{
 			"title": "FIRST BUILDS + THE TEAM BANK",
-			"body": "Your first tower each match is free, any type (not the Base or the Bank): the build bar marks it FREE. Upgrades always cost, and a free tower sells for nothing.\nThe Bank (UTILITY) is the team's shared store: deposit crystals there (Z facing it, or E for its panel; in the commander view select it) and they stop weighing you down. Each wave you may take back your own deposits plus an equal share of what the others put in. Every deposit and withdrawal shows in the team feed."
+			"body": "Your first tower each match is free, any type: the build bar marks it FREE. Upgrades always cost, and a free tower sells for nothing.\nThe Bank is the team's shared store, in the cave kiosk with the Base: deposit crystals there (Z facing it, or E for its panel; in the commander view select it) and they stop weighing you down. Each wave you may take back your own deposits plus an equal share of what the others put in. Every deposit and withdrawal shows in the team feed."
 		}
 	],
 	"relics": [],
@@ -5493,22 +5493,22 @@
 			{
 				"name": "Short",
 				"description": "",
-				"waves": 6
+				"waves": 0
 			},
 			{
 				"name": "Standard",
 				"description": "",
-				"waves": 10
+				"waves": null
 			},
 			{
 				"name": "Long",
 				"description": "",
-				"waves": 15
+				"waves": null
 			},
 			{
 				"name": "Endless",
 				"description": "",
-				"waves": 0
+				"waves": null
 			}
 		],
 		"upgradeCost": [
@@ -5554,10 +5554,6 @@
 	},
 	"hints": [
 		{
-			"id": "Boss",
-			"text": "A BOSS wave: one huge enemy that shrugs off tower fire. Aim your own shots at its glowing weak spots - they hit for double."
-		},
-		{
 			"id": "GrayRock",
 			"text": "Gray rocks give a few crystals of a random color. Colored crystals always give their own color."
 		},
@@ -5575,7 +5571,7 @@
 		},
 		{
 			"id": "Heartstone",
-			"text": "Heart Stone! It is heavy, and it only counts once you bank it at your Base. Heart Stone still in your pocket when the match ends is lost."
+			"text": "Heart Stone! It is heavy, and it draws enemies: bank it at your Base. A win pays the final boss's Heart Stones in full and half of the others in your pocket, rounded up; the others on the ice are lost. If you lose, your pocket is lost."
 		},
 		{
 			"id": "FeedPower",
@@ -5587,11 +5583,11 @@
 		},
 		{
 			"id": "FreeFirstBuild",
-			"text": "Your first tower this match is free, any type (the Base and the Bank excepted): the build bar marks it FREE. Upgrades still cost."
+			"text": "Your first tower this match is free, any type: the build bar marks it FREE. Upgrades still cost."
 		},
 		{
 			"id": "Roles",
-			"text": "Roles: you build your role's towers (the others gray out, marked with the role that builds them); everyone builds the Base, Stone Wall and Bank. Jack of All Trades builds the basics up to level 7. A Tank taunts with C."
+			"text": "Roles: you build your role's towers (the others gray out, marked with the role that builds them); everyone can build the Stone Wall and upgrade the Base. Jack of All Trades builds the basics up to level 7. A Tank taunts with C."
 		},
 		{
 			"id": "TeamBank",

@@ -21,6 +21,58 @@
 			"Solo: supplies and the Repair Kit you bring from the Hollow now reach your match.",
 			"Saves: a damaged or missing profile comes back from a good copy, and the game tells you when it can't save.",
 			"Fixes: a huge crystal drop no longer freezes you, enemies avoid spawning on your buildings, stuck miners free themselves, and long pasted chat no longer disconnects you."
+		],
+		"images": [
+			{
+				"src": "v0-1-4/warded-shell.jpg",
+				"caption": "A warded enemy wears a violet shell that stops tower fire. Break it with a gun you carry or a tower you man.",
+				"note": 0
+			},
+			{
+				"src": "v0-1-4/breach-warning.jpg",
+				"caption": "A ring and a red BREACH mark show where warded Ice Brawlers will dig up, 6 seconds ahead.",
+				"note": 1
+			},
+			{
+				"src": "v0-1-4/halvar-tutorial.jpg",
+				"caption": "Halvar, your trainer, walks you through the Tutorial.",
+				"note": 2
+			},
+			{
+				"src": "v0-1-4/halvar-first-match.jpg",
+				"caption": "In the first match you host, Halvar plays beside you and teaches as you go.",
+				"note": 2
+			},
+			{
+				"src": "v0-1-4/keen-eye.jpg",
+				"caption": "The new Keen Eye skill raises your bonus on a boss's weak spot to 20%, then 30%.",
+				"note": 3
+			},
+			{
+				"src": "v0-1-4/build-where-you-walk.jpg",
+				"caption": "You can only build where you could walk.",
+				"note": 4
+			},
+			{
+				"src": "v0-1-4/shield-wall-power.jpg",
+				"caption": "A Shield Wall shows its real power cost: 2 power a second at level 1.",
+				"note": 4
+			},
+			{
+				"src": "v0-1-4/gun-not-charging.jpg",
+				"caption": "An empty gun tells you why it isn't charging.",
+				"note": 5
+			},
+			{
+				"src": "v0-1-4/lobby-match-settings.jpg",
+				"caption": "Match settings sit at the top of the lobby, with CHANGE SETTINGS right beside them.",
+				"note": 6
+			},
+			{
+				"src": "v0-1-4/match-end-guest.jpg",
+				"caption": "Guests now see the same ending and results as the host.",
+				"note": 7
+			}
 		]
 	},
 	{
